@@ -11,4 +11,4 @@
 # wap to return the length of each word
 
 text = "python is a programming language"
-
+print(text)
