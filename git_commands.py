@@ -6,8 +6,9 @@
 # git add filename
 # git commit -m "message"
 # git log
+# git log --oneline
 
-# wap to return th elength of each word
+# wap to return the length of each word
 
 text = "python is a programming language"
 k={i:len(i) for i in text.split()}
