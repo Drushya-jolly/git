@@ -13,3 +13,5 @@
 text = "python is a programming language"
 k={i:len(i) for i in text.split()}
 print(k)
+
+new = "Python"
